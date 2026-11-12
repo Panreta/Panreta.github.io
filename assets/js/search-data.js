@@ -37,7 +37,18 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/cv/";
           },
-        },{id: "post-kl-divergence-and-entropy",
+        },{id: "post-understanding-gradient-descent-by-partial-differential-equation",
+        
+          title: "Understanding gradient descent by partial differential equation.",
+        
+        description: "The origin of care divergence and why it has such property.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/GradientFlow/";
+          
+        },
+      },{id: "post-kl-divergence-and-entropy",
         
           title: "KL-Divergence and Entropy",
         
