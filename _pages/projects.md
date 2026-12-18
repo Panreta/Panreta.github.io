@@ -2,11 +2,9 @@
 layout: page
 title: projects
 permalink: /projects/
-description: A growing collection of your cool projects.
-nav: False
-
-nav_order: 3
-display_categories: [work, fun]
+description: Websites I've designed and built. Each one is live, so click a card to try it right here.
+nav: true
+nav_order: 2
 horizontal: false
 ---
 

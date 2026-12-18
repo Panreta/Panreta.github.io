@@ -10,6 +10,7 @@ profile:
   more_info: >
     <p>Seattle, WA | Looking for jobs</p>
     <p>Open to relocate and remote</p>
+    <p>🛠️ <a href="/projects/">Things I've built</a>: live websites you can try</p>
       <p>
       <a href="https://www.linkedin.com/in/tingyu-zhang-424065388/" target="_blank" style="display:inline-flex; align-items:center; gap:6px; text-decoration:none; color:#0077B5;">
         <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/linkedin.svg" width="16" height="16" style="filter: invert(29%) sepia(98%) saturate(1234%) hue-rotate(182deg) brightness(96%) contrast(101%);">
@@ -24,9 +25,6 @@ profile:
     </p>
         
     </p>
-
-  
-   
 
 selected_papers: false # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
@@ -44,6 +42,6 @@ latest_posts:
 
 I am Tingyu Zhang (张听雨), a Master's student in Computer Science at **Northeastern University Seattle** (4.0 GPA), with a Bachelor's in Applied Mathematics from **Southern University of Science and Technology**. My work sits at the intersection of machine learning research and engineering.
 
-I published research on **reinforcement learning with entropy optimization** at [ICLR 2026](#) and co-authored an arXiv preprint on multi-armed bandits. My research interests include machine learning system development, reinforcement learning  and optimization fine tuning, GenAI and LLM-based agents.
+I published research on **reinforcement learning with entropy optimization** at [ICLR 2026](#) and co-authored an arXiv preprint on multi-armed bandits. My research interests include machine learning system development, reinforcement learning and optimization fine tuning, GenAI and LLM-based agents.
 
 I am currently based in the United States, open to research collaborations and industry opportunities in machine learning, perception, and autonomous systems.
